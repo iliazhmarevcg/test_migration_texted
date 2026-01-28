@@ -1,2 +1,1 @@
-# test_migration_texted
-text editor migration test
+a simple text editor console applocation on java 21
